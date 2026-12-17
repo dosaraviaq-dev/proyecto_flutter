@@ -1,10 +1,12 @@
+import 'package:aplicacion_upea/config/constants/enviroments.dart';
 import 'package:aplicacion_upea/config/router/app_routes.dart';
 import 'package:aplicacion_upea/config/theme/app_theme.dart';
 import 'package:aplicacion_upea/config/theme/dark_mode_provider.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-void main() {
+void main() async {
+  await Enviroments.initEnvironment();
   runApp(ProviderScope(child: const MainApp()));
 }
 
